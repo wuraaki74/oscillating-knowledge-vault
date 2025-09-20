@@ -1,0 +1,23 @@
+[project]
+name = "oscillating-knowledge-vault"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/oscillating-knowledge-vault/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.oscillating-knowledge-vault]
+path = "contracts/oscillating-knowledge-vault.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
